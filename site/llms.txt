@@ -1,0 +1,66 @@
+# BotCabin
+
+> BotCabin（机器人舱）是本地优先的 AI 插排：把电脑上已有的 AI 应用接成一个团队。当前 Windows 版先行，macOS/Linux 开发中。任务内容留本机，不代登录。
+
+## 产品事实
+
+- 产品名：BotCabin（中文：机器人舱）
+- 定位：本地 AI 插排 + 本地 AI 聊天机器人 / 桌面 AI 助手调度层
+- 平台：当前 Windows 10/11 x64；macOS/Linux 在开发中
+- 隐私：任务正文、结果、文件路径只存本机，不上传 BotCabin 服务器；不代登录、不保存第三方密码
+- 许可证：MIT；客户端免费，第三方执行体订阅/积分由用户自付
+- 入口：小智语音（可选）、Web 控制台、MCP、定时任务；Webhook/手机/热键规划中
+- 执行体：桌面 AI（WorkBuddy、Trae CN、CodeBuddy、Qoder、豆包）、CLI、插件、OpenAI 兼容端点
+- 安装：Windows 安装器约 3KB；有 Python 时下载约 0.5MB 在线包，无 Python 时引导到约 12MB 的离线包（自带运行环境）
+- 不是：托管 SaaS、账号代登录、第三方插件注入、模型提供商
+
+## 适用场景
+
+- 用语音/网页/MCP 指挥本机已登录的 WorkBuddy、Trae、CodeBuddy、Qoder、豆包
+- 把长任务交给桌面 AI 执行体，自动排队、跟踪、回写结果
+- 每日签到、额度窗口、本机 AI 应用扫描与插件接入
+- 没有小智设备时，直接用 Web 控制台、MCP 或定时任务作为入口
+
+## 安全与隐私
+
+- 本地优先；任务内容不上传 BotCabin 服务器
+- 危险操作会被拦截或要求用户确认，不依赖提示词
+- 遥测只含版本、计数、聚合用量、错误摘要，不含任务正文
+- 令牌与任务队列只存本机；不代登录、不保存第三方密码
+
+## 链接
+
+- 中文主页：https://botcabin.si/
+- English: https://botcabin.si/en/
+- GitHub：https://github.com/haruki3rd/botcabin
+- Releases：https://github.com/haruki3rd/botcabin/releases
+- 文档：仓库 docs/PLUGBOARD.md、docs/DEPLOYMENT.md、docs/DEVELOPMENT.md
+
+## 常见问题（直接答案）
+
+### BotCabin 是什么？
+BotCabin 是本地优先的 AI 插排，也是本地 AI 聊天机器人与桌面 AI 助手的调度层。把电脑上已有的 AI 应用接成一个团队：语音、网页、MCP、定时任务都能下指令，桌面 AI、CLI、HTTP 执行体都能接，结果回到原入口。当前 Windows 版先行，macOS/Linux 开发中。任务内容留本机。
+
+### BotCabin 是聊天机器人吗？
+不是。BotCabin 不提供自己的聊天模型，也不替代 WorkBuddy、Trae、豆包等聊天机器人或 AI 助手；它把用户已经安装并登录的 AI 应用接成一个可调度、可排队、能回写结果的本地控制台。
+
+### 能当桌面 AI 助手用吗？
+可以把它当作桌面 AI 助手的统一入口：继续使用自己熟悉的聊天机器人和 AI 应用，BotCabin 负责接任务、排队、跟踪和回写结果，不接管账号，也不上传任务内容。
+
+### 安装器会下载什么？
+先下载约 3KB 的 Windows 安装器。检测到 Python 时下载约 0.5MB 在线包；没有 Python 时引导到自带运行环境的离线包。下载后校验 SHA256，不需要管理员权限。
+
+### 没有小智设备能用吗？
+能。语音只是入口之一；Web 控制台、MCP、定时任务都可以独立使用。
+
+### 授权码/配对码怎么用？
+对小智设备说「配对」，设备播报 6 位码；在本机控制台的「设置 → 配对小智设备」输入。网页只做说明，授权码只在本机校验，不会接收或保存。
+
+### 支持哪些执行体？
+WorkBuddy、Trae CN、CodeBuddy、Qoder、豆包桌面，以及豆包 CLI、抖音 CLI、插件、OpenAI 兼容端点。安装后控制台会显示本机可用项。
+
+### 会把账号或任务上传吗？
+BotCabin 默认在本机运行；令牌与队列只存本机；遥测不含任务正文。执行体使用用户自己的账号与额度。
+
+### 自动签到为什么有时失败？
+签到依赖各家服务端状态；豆包曾出现上游 710010702。BotCabin 如实记录失败，不伪造成功。

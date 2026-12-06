@@ -1,0 +1,24 @@
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.html
+  Cache-Control: public, max-age=300, must-revalidate
+
+/downloads/*
+  X-Robots-Tag: noindex
+
+/downloads/BotCabin-Setup.cmd
+  Cache-Control: no-cache, no-store, must-revalidate
+  Content-Disposition: attachment; filename="BotCabin-Setup.cmd"
+
+/downloads/*.zip
+  Cache-Control: public, max-age=31536000, immutable
+  Content-Disposition: attachment

@@ -1,0 +1,27 @@
+User-agent: *
+Allow: /
+Disallow: /downloads/
+
+# AI / answer engines: public product facts are intentionally crawlable.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+Sitemap: https://botcabin.si/sitemap.xml

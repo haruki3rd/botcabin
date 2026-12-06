@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BotCabin — Local AI Chatbot &amp; Desktop AI Agent Orchestrator for Windows</title>
+  <meta name="description" content="BotCabin is a local-first AI plugboard that turns the AI chatbot, desktop assistant and agent apps already on your computer — WorkBuddy, Trae CN, CodeBuddy, Qoder, Doubao and more — into one team. Start from voice, web, MCP or schedules; task content stays on your machine. Windows first; macOS and Linux in development. MIT open source.">
+  <meta name="keywords" content="BotCabin,local AI plugboard,local AI chatbot,Windows chatbot,desktop AI assistant,AI bot,local-first AI orchestrator,multi-agent orchestration,AI task router,desktop AI automation,AI agents,MCP,WorkBuddy,Trae CN,CodeBuddy,Qoder,Doubao,Windows AI tool,macOS AI tool,Linux AI tool,privacy">
+  <meta name="author" content="BotCabin contributors">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+  <meta name="theme-color" content="#12100E">
+  <link rel="canonical" href="https://botcabin.si/en/">
+  <link rel="alternate" hreflang="zh-CN" href="https://botcabin.si/">
+  <link rel="alternate" hreflang="en" href="https://botcabin.si/en/">
+  <link rel="alternate" hreflang="x-default" href="https://botcabin.si/">
+<link rel="icon" href="../assets/favicon.ico?v=3" sizes="any">
+  <link rel="icon" href="../assets/icon-32.png?v=3" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/icon-180.png?v=3">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BotCabin">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="BotCabin — Local AI Chatbot &amp; Desktop AI Agent Orchestrator">
+  <meta property="og:description" content="Turn the AI chatbot, desktop assistant and agent apps on your computer into one team. Start from voice, web, MCP or schedules; task content stays local. Windows now; macOS/Linux in development.">
+  <meta property="og:url" content="https://botcabin.si/en/">
+  <meta property="og:image" content="https://botcabin.si/assets/og-en.png?v=3">
+  <meta property="og:image:alt" content="BotCabin — local AI plugboard">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BotCabin — Local AI Chatbot &amp; Desktop AI Agent Orchestrator">
+  <meta name="twitter:description" content="Turn the AI apps on your computer into one team. Task content stays local; Windows now, macOS/Linux in development.">
+  <meta name="twitter:image" content="https://botcabin.si/assets/og-en.png?v=3">
+  <meta name="twitter:image:alt" content="BotCabin — local AI plugboard">
+  <link rel="stylesheet" href="../styles.css?v=1.0.0-beta.1.18">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "BotCabin",
+        "url": "https://botcabin.si/",
+        "logo": "https://botcabin.si/assets/icon-512.png?v=3",
+        "sameAs": ["https://github.com/haruki3rd/botcabin"]
+      },
+      {
+        "@type": "WebSite",
+        "name": "BotCabin",
+        "url": "https://botcabin.si/en/",
+        "inLanguage": ["en", "zh-CN"]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "BotCabin",
+        "applicationCategory": "UtilitiesApplication",
+        "applicationSubCategory": "Local AI orchestration and multi-agent control",
+        "operatingSystem": "Windows 10, Windows 11; macOS and Linux planned",
+        "softwareVersion": "1.0.0-beta.1",
+        "datePublished": "2026-12-06",
+        "dateModified": "2026-12-07",
+        "license": "https://opensource.org/license/mit",
+        "isAccessibleForFree": true,
+        "downloadUrl": "https://botcabin.si/downloads/BotCabin-Setup.cmd",
+        "softwareHelp": "https://botcabin.si/en/#faq",
+        "screenshot": "https://botcabin.si/assets/og-en.png?v=3",
+        "sameAs": ["https://github.com/haruki3rd/botcabin"],
+        "keywords": "local AI plugboard, local AI chatbot, Windows chatbot, desktop AI assistant, AI bot, multi-agent orchestration, AI task router, desktop AI automation, MCP, Windows, privacy",
+        "description": "BotCabin is a local-first AI plugboard and desktop AI assistant control layer: turn the AI chatbot, desktop assistant and agent apps already on your computer into one team. Windows is available now; macOS and Linux are in development.",
+        "featureList": [
+          "Plural entry sockets (voice/web/MCP/schedules/webhooks)",
+          "Plural executor sockets (desktop/CLI/HTTP/plugins)",
+          "Task content stays on your machine",
+          "Windows available now; macOS/Linux in development",
+          "Daily check-in and quota ledger",
+          "Offline package with bundled runtime"
+        ],
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "HowTo",
+        "name": "Install BotCabin on Windows",
+        "description": "From downloading the installer to sending your first local AI task.",
+        "totalTime": "PT5M",
+        "inLanguage": "en",
+        "step": [
+          { "@type": "HowToStep", "position": 1, "name": "Download the installer", "text": "Download the ~3 KB Windows installer; no admin rights are required." },
+          { "@type": "HowToStep", "position": 2, "name": "Run the installer", "text": "It checks for Python, downloads the matching package and verifies SHA256." },
+          { "@type": "HowToStep", "position": 3, "name": "Choose an entry", "text": "Pair a voice device or use the local console, MCP, or schedules." },
+          { "@type": "HowToStep", "position": 4, "name": "Send a task", "text": "Send a task from the console; the result returns to the task center and the original entry." }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is BotCabin?",
+            "acceptedAnswer": { "@type": "Answer", "text": "BotCabin is a local-first AI plugboard that turns the AI apps already on your computer into one team. Voice, web, MCP, schedules and webhooks can be entries; desktop AI, CLIs, HTTP endpoints and plugins can be executors. Windows is available now; macOS and Linux are in development." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is BotCabin a chatbot?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. BotCabin does not provide its own chat model and does not replace WorkBuddy, Trae, Doubao or other chatbot and AI assistant apps. It connects apps you already installed and signed in to into one local, schedulable console." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use it as a desktop AI assistant?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, as a unified entry for desktop AI assistants: keep using the chatbot and AI apps you already know, while BotCabin handles task intake, queueing, tracking and result delivery. It does not take over accounts or upload task content." }
+          },
+          {
+            "@type": "Question",
+            "name": "What does the installer download?",
+            "acceptedAnswer": { "@type": "Answer", "text": "It first downloads a ~3 KB Windows installer. If Python is present, it downloads the ~0.5 MB online package; if not, it points you to the offline package with a bundled runtime. SHA256 is verified before install, and no admin rights are required." }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I use the pairing code?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Say “pair” to the voice device; it reads a 6-digit code. Enter it in the local console under Settings → Pair device. The code is checked locally; this page is explanatory only and never receives or stores it." }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need a voice device?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. Voice is one entry point. You can use the web console, an MCP client, or schedules without any hardware." }
+          },
+          {
+            "@type": "Question",
+            "name": "Which desktop AI agents are supported?",
+            "acceptedAnswer": { "@type": "Answer", "text": "WorkBuddy, Trae CN, CodeBuddy, Qoder, Doubao Desktop, plus Doubao CLI, Douyin CLI, plugins, and OpenAI-compatible endpoints. After installation, the console shows what is available on that machine; no third-party plugin is installed." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my account or task content uploaded?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Task text, results and file paths stay on your computer and are not uploaded to BotCabin servers. Telemetry contains version, counts and aggregate usage only. Keep using the accounts already signed in to your AI apps; BotCabin does not log in for you or store third-party passwords." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is BotCabin free?",
+            "acceptedAnswer": { "@type": "Answer", "text": "The client is MIT-licensed and free. Third-party agent subscriptions, credits, and account costs are paid by the user." }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does automatic check-in sometimes fail?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Check-in depends on each vendor's server state. Doubao has returned upstream error 710010702; BotCabin records the failure instead of faking success. Account quota or model changes can also block an agent." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="/en/" aria-label="BotCabin home">
+      <img src="../assets/mark-128.png?v=3" alt="" width="34" height="34">
+      <span>Bot<em>Cabin</em></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+    <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+      <a href="#main">Home</a>
+      <a href="#why">Why</a>
+      <a href="#how">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#security">Security</a>
+      <a href="#connect">Voice pairing</a>
+      <a href="#faq">FAQ</a>
+      <a class="gh-icon" data-link="github" href="#download" aria-label="BotCabin GitHub repository" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.73.5.75 5.6.75 11.9c0 5 3.17 9.24 7.56 10.74.55.1.75-.24.75-.54v-2.1c-3.08.68-3.73-1.3-3.73-1.3-.5-1.3-1.23-1.65-1.23-1.65-1-.7.08-.68.08-.68 1.1.08 1.68 1.16 1.68 1.16 1 1.72 2.62 1.23 3.26.94.1-.73.4-1.23.72-1.51-2.46-.28-5.05-1.27-5.05-5.64 0-1.25.43-2.27 1.14-3.07-.12-.29-.5-1.45.1-3.02 0 0 .93-.3 3.05 1.18a10.2 10.2 0 0 1 5.56 0c2.12-1.48 3.05-1.18 3.05-1.18.6 1.57.22 2.73.1 3.02.71.8 1.14 1.82 1.14 3.07 0 4.38-2.6 5.36-5.07 5.64.4.36.76 1.06.76 2.14v3.17c0 .3.2.65.76.54a11.4 11.4 0 0 0 7.55-10.74C23.25 5.6 18.27.5 12 .5Z"/></svg><span class="gh-label">GitHub</span></a>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <a class="lang-opt" href="/" lang="zh-CN" hreflang="zh-CN">中</a>
+        <span class="lang-opt on" aria-current="true">EN</span>
+      </div>
+    </nav>
+    <a class="nav-cta" href="#download">Download Windows installer</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <div class="badge"><span class="dot"></span> Windows available now · macOS/Linux in development · MIT</div>
+          <h1 id="hero-title">Your local AI crew,<br>all in <span class="grad">one cabin</span>.</h1>
+          <p class="hero-lead">BotCabin is a local-first AI plugboard: it turns WorkBuddy, Trae CN, CodeBuddy, Qoder, Doubao and other AI chatbot, desktop assistant and agent apps already on your computer into one team. Start from voice, web, MCP or a schedule; your task content stays on this PC.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#download">Download Windows installer</a>
+            <a class="btn btn-ghost" href="#how">See how it works</a>
+          </div>
+          <p class="hero-note">No voice device required · <a class="inline-link" href="http://127.0.0.1:8877/console/" target="_blank" rel="noopener">Open local console</a> · <a class="inline-link" href="#connect">Voice pairing</a></p>
+        </div>
+
+        <div class="console" aria-label="BotCabin console preview">
+          <div class="console-top">
+            <span class="traffic"><i></i><i></i><i></i></span>
+            <span>BotCabin Console</span>
+            <span class="console-live">● local console</span>
+          </div>
+          <div class="console-body">
+            <div class="mock-side" aria-hidden="true">
+              <div class="item on"></div><div class="item"></div><div class="item"></div>
+              <div class="item"></div><div class="item"></div><div class="item"></div>
+            </div>
+            <div class="mock-main">
+              <div class="mock-head"><b>Task center</b><span>3 active · 1 done</span></div>
+              <div class="task">
+                <div class="row"><span class="agent-pill">WorkBuddy</span><span>Desktop cleanup</span><span class="state">● done</span></div>
+                <p>Create a “Project Docs” folder and archive PDFs from Downloads by date.</p>
+              </div>
+              <div class="task dim">
+                <div class="row"><span class="agent-pill">Trae CN</span><span>Build fix</span><span class="state">● running</span></div>
+                <p>Find why npm build fails and fix it without changing business logic.</p>
+              </div>
+              <div class="task dim">
+                <div class="row"><span class="agent-pill">MCP</span><span>External call</span><span class="state">● queued</span></div>
+                <p>Generate an integration checklist and write the result back to the task.</p>
+              </div>
+              <div class="result"><b>✓ Result returned</b> · <code>7 + 5 = 12</code> · back to voice / console</div>
+              <div class="mock-input">Ask a new task…<span>⌘K</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="home-value" aria-label="Core capabilities">
+    <div class="wrap">
+      <div class="value-grid">
+        <article class="value-item">
+          <span class="value-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h8M4 12h8M4 17h8M15 8l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div><b>Many ways in</b><p>Voice, web, MCP or a schedule</p></div>
+        </article>
+        <article class="value-item">
+          <span class="value-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v4m0 0 5 6m-5-6-5 6"/></g></svg></span>
+          <div><b>Agent team</b><p>WorkBuddy, Trae, CodeBuddy, Qoder, Doubao</p></div>
+        </article>
+        <article class="value-item">
+          <span class="value-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V8a4 4 0 0 1 8 0v2"/><circle cx="12" cy="15" r="1.2"/></g></svg></span>
+          <div><b>Stays on your PC</b><p>No account hand-off, no chat uploads</p></div>
+        </article>
+      </div>
+      <div class="agent-bar">
+        <span class="agent-bar-label">Supported local agents (examples)</span>
+        <div class="agent-bar-logos">
+          <span class="agent-bar-item"><img class="agent-logo" src="../assets/agents/workbuddy.svg" alt="">WorkBuddy</span>
+          <span class="agent-bar-item"><img class="agent-logo mono" src="../assets/agents/trae.svg" alt="">Trae CN</span>
+          <span class="agent-bar-item"><img class="agent-logo" src="../assets/agents/codebuddy.svg" alt="">CodeBuddy</span>
+          <span class="agent-bar-item"><img class="agent-logo mono" src="../assets/agents/qoder.svg" alt="">Qoder</span>
+          <span class="agent-bar-item"><img class="agent-logo" src="../assets/agents/doubao.svg" alt="">Doubao</span>
+          <span class="agent-bar-item"><img class="agent-logo" src="../assets/agents/douyin.svg" alt="">Douyin CLI</span>
+          <span class="agent-bar-item"><img class="agent-logo" src="../assets/agents/api.svg" alt="">OpenAI-compatible</span>
+          <span class="agent-bar-item"><img class="agent-logo" src="../assets/agents/plugin.svg" alt="">Plugin</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Why BotCabin</div>
+        <h2 id="why-title">You don't need another AI. You need one place to direct the ones you have.</h2>
+        <p class="lead">You already use WorkBuddy, Trae, CodeBuddy, Qoder, and Doubao. They are powerful, but the entry points are scattered, tasks need babysitting, and results live in different windows. BotCabin puts “who does what, when, and who gets told” into one local place.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <div class="icon">01</div>
+          <h3>Any entry, every agent</h3>
+          <p>Voice, web, MCP, schedules and webhooks share one router and task state machine. Name an executor or let keywords route automatically.</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon">02</div>
+          <h3>Use accounts you already have</h3>
+          <p>No account takeover, no re-login, no third-party API requirement. The bridge types into apps you are already signed in to; quotas stay yours.</p>
+        </article>
+        <article class="card reveal">
+          <div class="icon">03</div>
+          <h3>Local-first and auditable</h3>
+          <p>BotCabin runs locally. Tokens and queues stay on your machine. Dangerous actions are blocked or require confirmation before dispatch.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">How it works</div>
+        <h2 id="how-title">Any entry, one task chain</h2>
+        <p class="lead">Entries are plural; executors are plural. The board does not bind to one vendor; adding a new entry or executor does not change the core.</p>
+      </div>
+      <div class="flow">
+        <div class="flow-step reveal"><div class="flow-num">01</div><h3>Accept</h3><p>Voice, web, MCP, schedules, webhooks and other entries enter a unified queue with source and safety verdict.</p></div>
+        <div class="flow-step reveal"><div class="flow-num">02</div><h3>Route</h3><p>Pick an executor by name, keywords, and availability. Busy agents queue instead of interrupting a running session.</p></div>
+        <div class="flow-step reveal"><div class="flow-num">03</div><h3>Execute</h3><p>Hand the task to a desktop AI, CLI or HTTP executor that is already open and signed in; the result returns to that session.</p></div>
+        <div class="flow-step reveal"><div class="flow-num">04</div><h3>Return</h3><p>Results land in the task center and flow back to voice playback, MCP response, or the console.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Capabilities</div>
+        <h2 id="features-title">Not another chat box. A local AI plugboard.</h2>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal"><div class="icon">⇄</div><h3>Multi-agent routing</h3><p>WorkBuddy / Trae CN / CodeBuddy / Qoder / Doubao Desktop. An agent is one entry in a registry, not hard-coded code.</p></article>
+        <article class="card reveal"><div class="icon">⌁</div><h3>Task state machine</h3><p>Accept → dispatch → run → result, fully tracked. Stop, follow up, resume in the same session, and reclaim zombie tasks.</p></article>
+        <article class="card reveal"><div class="icon">◈</div><h3>Safety gate</h3><p>Delete, format, transfer, password and other dangerous intents are rejected in code. Local writes require Origin + custom-header checks.</p></article>
+        <article class="card reveal"><div class="icon">↻</div><h3>Check-in &amp; quota</h3><p>Native quota windows and daily check-in for supported agents. Failures are recorded honestly, with no third-party accelerator.</p></article>
+        <article class="card reveal"><div class="icon">⌘</div><h3>MCP control plane</h3><p>9 tools for dispatch, follow-up, status, stop, health, and verification. Any MCP client can drive the local agents.</p></article>
+        <article class="card reveal"><div class="icon">▣</div><h3>Two packages</h3><p>A ~0.5 MB online installer or a ~12 MB offline package with Python 3.12 bundled. No PATH changes.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="entry-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Entries &amp; Agents</div>
+        <h2 id="entry-title">No hardware lock-in. No single-model lock-in.</h2>
+        <p class="lead">Voice is one entry, not a prerequisite. Without a device, the web console is the entry. Adding a new agent is a registry entry.</p>
+      </div>
+      <div class="split">
+        <div class="panel reveal">
+          <h3>Entry points (examples)</h3>
+          <p>One safety gate and one task model keep every entry consistent; adding a new entry does not change the core.</p>
+          <ul class="check">
+            <li>Voice device (one entry, optional)</li>
+            <li>Local web console</li>
+            <li>MCP (Claude Desktop, IDE, other agents)</li>
+            <li>Schedules (daily check-in, recurring tasks)</li>
+            <li>Webhook / phone / hotkey (planned)</li>
+          </ul>
+        </div>
+        <div class="panel reveal">
+          <h3>Agents &amp; extensions</h3>
+          <p>Built-in local agents, plus CLI, plugin and compatible-endpoint extensions.</p>
+          <div class="agent-chips">
+            <span class="chip"><img class="agent-logo" src="../assets/agents/workbuddy.svg" alt=""><b>WorkBuddy</b></span>
+            <span class="chip"><img class="agent-logo mono" src="../assets/agents/trae.svg" alt=""><b>Trae CN</b></span>
+            <span class="chip"><img class="agent-logo" src="../assets/agents/codebuddy.svg" alt=""><b>CodeBuddy</b></span>
+            <span class="chip"><img class="agent-logo mono" src="../assets/agents/qoder.svg" alt=""><b>Qoder</b></span>
+            <span class="chip"><img class="agent-logo" src="../assets/agents/doubao.svg" alt=""><b>Doubao</b></span>
+            <span class="chip"><img class="agent-logo" src="../assets/agents/douyin.svg" alt=""><b>Douyin</b></span>
+            <span class="chip"><img class="agent-logo" src="../assets/agents/api.svg" alt=""><b>OpenAI-compatible</b></span>
+            <span class="chip"><img class="agent-logo" src="../assets/agents/plugin.svg" alt=""><b>Plugin</b></span>
+          </div>
+          <p class="agent-note">How each app connects varies; the console shows what is available on your machine after installation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="security" aria-labelledby="security-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Security &amp; privacy</div>
+        <h2 id="security-title">Your work stays on your PC. Your accounts stay yours.</h2>
+        <p class="lead">BotCabin does not use your accounts to log in for you, and does not send task content to our servers. It works on your computer with the AI apps you already signed in to.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal"><div class="icon">⌂</div><h3>Task content stays local</h3><p>Task text, results and file paths stay on this PC. Telemetry contains version, counts and aggregate usage only — not what you are working on.</p></article>
+        <article class="card reveal"><div class="icon">◉</div><h3>Your accounts stay yours</h3><p>Keep using the accounts already signed in to WorkBuddy, Trae, CodeBuddy, Qoder and Doubao. No password collection, no account hand-off.</p></article>
+        <article class="card reveal"><div class="icon">⛨</div><h3>Dangerous actions stop first</h3><p>Delete, transfer or system-changing requests are rejected or require your confirmation before anything runs.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="download" aria-labelledby="download-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Install</div>
+        <h2 id="download-title">One installer, four steps to your workspace</h2>
+        <p class="lead">Windows is available first (10/11 x64); macOS and Linux are in development. The installer checks for Python: with it, downloads the ~0.5 MB online package; without it, points you to the offline package with a bundled runtime.</p>
+      </div>
+      <div class="platform-picker" aria-label="Platform support">
+        <div class="platform is-recommended" data-platform="win"><b>Windows</b><small>Available · recommended</small></div>
+        <div class="platform" data-platform="mac"><b>macOS</b><small>In development</small></div>
+        <div class="platform" data-platform="linux"><b>Linux</b><small>In development</small></div>
+      </div>
+      <p class="os-hint" data-os-hint>Windows is available now; macOS and Linux are in development.</p>
+      <div class="installer-card reveal">
+        <div class="installer-copy">
+          <div class="eyebrow">Windows Installer</div>
+          <h3>Small installer, right package</h3>
+          <p>The installer is about 3 KB. With Python it downloads the 0.5 MB online package; without Python it sends you to the GitHub offline package. SHA256 is verified before install.</p>
+          <div class="installer-meta">
+            <span>Online package ~0.5 MB</span>
+            <span>Offline package ~12 MB</span>
+            <span>No admin rights</span>
+          </div>
+        </div>
+        <div class="installer-actions">
+          <a class="btn btn-primary" href="../downloads/BotCabin-Setup.cmd" download>Download Windows installer</a>
+          <a class="btn btn-ghost" data-link="releases" data-pending="Offline package · GitHub Release coming soon" href="#download">Offline package · GitHub</a>
+        </div>
+      </div>
+      <p class="installer-warn">This installer is an unsigned beta. Windows may show an unknown-publisher warning; verify SHA256 before running it.</p>
+      <div class="install">
+        <div class="step reveal"><h3>Download the installer</h3><p>About 3 KB, no bundled runtime; no admin rights or system PATH changes.</p></div>
+        <div class="step reveal"><h3>Run the installer</h3><p>It detects Python, downloads the matching package, verifies SHA256, extracts and starts the install flow.</p></div>
+        <div class="step reveal"><h3>Choose an entry</h3><p>Pair a voice device if you want one; otherwise use the web console, MCP or a schedule.</p></div>
+        <div class="step reveal"><h3>Send a task</h3><p>“Use WorkBuddy to calculate 7+5.” The result appears in the task center and returns to the entry.</p></div>
+      </div>
+      <div class="release-note" data-release-note hidden>
+        <span><b>The online installer is available.</b> The offline package will be on GitHub Releases; without Python or on a poor network, the installer points you there.</span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-ghost" data-link="docs" href="#faq">Read docs</a>
+        <a class="btn btn-ghost" href="#faq">Known issues</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="connect" aria-labelledby="connect-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Voice entry · optional</div>
+        <h2 id="connect-title">Optional: pair a voice entry with a 6-digit code</h2>
+        <p class="lead">Say “pair” to the voice device → it reads a 6-digit code → enter it in the local console. This page is explanatory only; the code is read by the device and is never generated, shown, or stored here.</p>
+        <div class="pair-status"><span class="dot"></span>Web status: explanatory only · pairing happens in the local console</div>
+      </div>
+      <div class="split">
+        <div class="panel reveal">
+          <h3>Three steps</h3>
+          <p>The console and pairing both stay on your PC.</p>
+          <ul class="check">
+            <li>Open the local console (installed with the app)</li>
+            <li>Say “pair” to the device; it reads six digits</li>
+            <li>Enter the code in Settings → Pair device</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="http://127.0.0.1:8877/console/#/settings" target="_blank" rel="noopener">Open local console</a>
+            <button class="btn btn-ghost" type="button" data-copy="http://127.0.0.1:8877/console/#/settings">Copy console URL</button>
+          </div>
+          <p class="hero-note">No device? Use the console, MCP, or a new task directly — no pairing needed.</p>
+        </div>
+        <div class="code-card reveal" aria-label="Six-digit pairing code illustration">
+          <div class="code-card-top">PAIRING CODE · 6 DIGITS · ILLUSTRATION</div>
+          <div class="code-cells" aria-hidden="true">
+            <span>•</span><span>•</span><span>•</span><span>•</span><span>•</span><span>•</span>
+          </div>
+          <p>The device reads six digits; enter them in the local console. This page never shows the real code.</p>
+          <div class="code-note">Checked locally · token stays in config.json</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">FAQ</div>
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <p class="lead">The essentials, answered before you install.</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>What is BotCabin?</summary>
+          <p>BotCabin is a local AI plugboard and desktop AI assistant control layer. Windows is available now; macOS and Linux are in development. It turns the AI chatbot, desktop assistant and agent apps already on your computer into one team: start from voice, web, MCP or a schedule; hand the task to a desktop AI, CLI or HTTP executor. Task content stays on your PC.</p>
+        </details>
+        <details>
+          <summary>Is BotCabin a chatbot?</summary>
+          <p>No. BotCabin does not provide its own chat model and does not replace WorkBuddy, Trae, Doubao or other chatbot and AI assistant apps. It connects apps you already installed and signed in to into one local, schedulable console.</p>
+        </details>
+        <details>
+          <summary>Can I use it as a desktop AI assistant?</summary>
+          <p>Yes, as a unified entry for desktop AI assistants: keep using the chatbot and AI apps you already know, while BotCabin handles task intake, queueing, tracking and result delivery. It does not take over accounts or upload task content.</p>
+        </details>
+        <details>
+          <summary>What does the installer download?</summary>
+          <p>It first downloads a ~3 KB Windows installer. If Python is present, it downloads the ~0.5 MB online package; if not, it points you to the offline package with a bundled runtime. SHA256 is verified before install, and no admin rights are required.</p>
+        </details>
+        <details>
+          <summary>How do I use the pairing code?</summary>
+          <p>Say “pair” to the voice device; it reads a 6-digit code. Enter it in the local console under Settings → Pair device. The code is checked locally; this page is explanatory only and never receives or stores it.</p>
+        </details>
+        <details>
+          <summary>Do I need a voice device?</summary>
+          <p>No. Voice is one entry point. You can use the web console, an MCP client, or schedules without any hardware.</p>
+        </details>
+        <details>
+          <summary>Which desktop AI agents are supported?</summary>
+          <p>WorkBuddy, Trae CN, CodeBuddy, Qoder, Doubao Desktop, plus Doubao CLI, Douyin CLI, plugins, and OpenAI-compatible endpoints. After installation, the console shows what is available on that machine; no third-party plugin is installed.</p>
+        </details>
+        <details>
+          <summary>Is my account or task content uploaded?</summary>
+          <p>BotCabin runs locally by default. Pairing tokens and task queues stay on the local machine. Telemetry contains version, counts, and aggregate usage, never task text. Agents use the user's own signed-in accounts and quotas.</p>
+        </details>
+        <details>
+          <summary>Is BotCabin free?</summary>
+          <p>The client is MIT-licensed and free. Third-party agent subscriptions, credits, and account costs are paid by the user.</p>
+        </details>
+        <details>
+          <summary>Why does automatic check-in sometimes fail?</summary>
+          <p>Check-in depends on each vendor's server state. Doubao has returned upstream error 710010702; BotCabin records the failure instead of faking success. Account quota or model changes can also block an agent.</p>
+        </details>
+        <details>
+          <summary>Does it require administrator rights?</summary>
+          <p>No. It installs into the current user's folder, does not write system-wide registry keys, and does not change PATH. The offline package does not require a separate Python installation.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="final-cta reveal">
+        <div>
+          <div class="eyebrow">Ready when you are</div>
+          <h2 id="cta-title">Put your local AI crew to work</h2>
+          <p>Windows available now · macOS/Linux in development · MIT · task content stays local</p>
+        </div>
+        <div class="final-actions">
+          <a class="btn btn-primary" href="#download">Download Windows installer</a>
+          <a class="btn btn-ghost" data-link="docs" href="#faq">Read docs</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../assets/mark-128.png?v=3" alt="" width="28" height="28">
+        <span>BotCabin · Your AI crew, one cabin.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#security">Security</a>
+        <a href="#faq">FAQ</a>
+        <a class="gh-link" data-link="github" href="#download" aria-label="BotCabin GitHub repository"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.73.5.75 5.6.75 11.9c0 5 3.17 9.24 7.56 10.74.55.1.75-.24.75-.54v-2.1c-3.08.68-3.73-1.3-3.73-1.3-.5-1.3-1.23-1.65-1.23-1.65-1-.7.08-.68.08-.68 1.1.08 1.68 1.16 1.68 1.16 1 1.72 2.62 1.23 3.26.94.1-.73.4-1.23.72-1.51-2.46-.28-5.05-1.27-5.05-5.64 0-1.25.43-2.27 1.14-3.07-.12-.29-.5-1.45.1-3.02 0 0 .93-.3 3.05 1.18a10.2 10.2 0 0 1 5.56 0c2.12-1.48 3.05-1.18 3.05-1.18.6 1.57.22 2.73.1 3.02.71.8 1.14 1.82 1.14 3.07 0 4.38-2.6 5.36-5.07 5.64.4.36.76 1.06.76 2.14v3.17c0 .3.2.65.76.54a11.4 11.4 0 0 0 7.55-10.74C23.25 5.6 18.27.5 12 .5Z"/></svg><span>GitHub</span></a>
+        <a data-link="docs" href="#faq">Docs</a>
+        <a data-link="security" href="#security">Security policy</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+        <a class="lang-opt" href="/" lang="zh-CN" hreflang="zh-CN">中</a>
+        <span class="lang-opt on" aria-current="true">EN</span>
+      </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> BotCabin contributors · MIT License</span>
+      <span>Community project. WorkBuddy / Trae / CodeBuddy / Qoder / Doubao / Douyin are trademarks of their owners.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../config.js"></script>
+<script src="../app.js"></script>
+</body>
+</html>

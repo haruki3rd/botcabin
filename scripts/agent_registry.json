@@ -1,0 +1,134 @@
+{
+  "workbuddy": {
+    "driver": "cdp",
+    "enabled": true,
+    "default": true,
+    "timeout": 600,
+    "model_prefix": "Hy4",
+    "description": "WorkBuddy 通用任务(默认,按任务复杂度自动选模型)"
+  },
+  "codebuddy": {
+    "driver": "cb",
+    "enabled": true,
+    "default": false,
+    "timeout": 180,
+    "model_prefix": "Hy4Free",
+    "description": "CodeBuddy IDE 编程任务(CDP 9223)",
+    "models": {
+      "named": {
+        "hy4free": "Hy4Free",
+        "免费": "Hy4Free",
+        "hy4": "Hy4Free"
+      },
+      "tiers": {
+        "simple": [
+          "Hy4Free"
+        ],
+        "medium": [
+          "Hy4Free"
+        ],
+        "complex": [
+          "Hy4Free"
+        ]
+      }
+    }
+  },
+  "trae": {
+    "driver": "trae",
+    "enabled": true,
+    "default": false,
+    "timeout": 180,
+    "model_prefix": "",
+    "description": "Trae CN IDE 协作(CDP 9225, Agent 档订阅内零边际成本)",
+    "models": {
+      "named": {
+        "seed-code": "Seed-Code",
+        "seed": "Seed-Code"
+      },
+      "tiers": {
+        "simple": [
+          "Seed-Code"
+        ],
+        "medium": [
+          "Seed-Code"
+        ],
+        "complex": [
+          "Seed-Code"
+        ]
+      }
+    }
+  },
+  "qoder": {
+    "driver": "qoder",
+    "enabled": true,
+    "default": false,
+    "timeout": 180,
+    "model_prefix": "",
+    "description": "Qoder agentic IDE(CDP 9226, 订阅 Credits;工作区自管,适合描述性任务)",
+    "models": {
+      "named": {
+        "hunger": "HungerG Free",
+        "hungerg": "HungerG Free",
+        "免费": "HungerG Free"
+      },
+      "tiers": {
+        "simple": [
+          "HungerG Free"
+        ],
+        "medium": [
+          "HungerG Free"
+        ],
+        "complex": [
+          "HungerG Free"
+        ]
+      }
+    }
+  },
+  "doubao": {
+    "driver": "doubao",
+    "enabled": true,
+    "default": false,
+    "timeout": 180,
+    "model_prefix": "",
+    "description": "豆包桌面版(CDP 9227, ProseMirror; Lite/低档最省, 支持本地电脑 Agent)"
+  },
+  "doubao-cli": {
+    "driver": "cli",
+    "enabled": false,
+    "default": false,
+    "timeout": 300,
+    "description": "豆包 CLI(命令行编程助手): 非交互执行, 原生推理强度参数(--effort Low/Medium/High)。前置: npm install -g @bytedance/doubao-cli + doubao login 扫码一次; 国内个人免费。与豆包桌面版二选一或并存。",
+    "match": {
+      "zh": ["豆包cli", "豆包命令行"],
+      "en": ["doubao-cli"]
+    }
+  },
+  "douyin": {
+    "driver": "douyin_cli",
+    "enabled": true,
+    "default": false,
+    "timeout": 120,
+    "description": "抖音 CLI(dy, pip 包 dy-cli): 命令式工具——搜索/热榜/下载/发布/直播/数据。桥做自然语言→子命令翻译(语音说'看看抖音热点'即可)。热榜/搜索免登录; 发布/点赞等需 dy init 扫码。",
+    "match": {
+      "zh": ["抖音", "抖一下", "热搜"],
+      "en": ["douyin", "tiktok"]
+    }
+  },
+  "openai-compat": {
+    "name": "openai-compat",
+    "driver": "openai_compat",
+    "enabled": false,
+    "default": false,
+    "timeout": 180,
+    "description": "generic OpenAI-compatible endpoint (workbuddy2api/Magpie/OpenRouter). DEFAULT OFF: account risk, see docs",
+    "match": {
+      "en": [
+        "openai-compat"
+      ],
+      "zh": [
+        "compat-endpoint"
+      ]
+    },
+    "risk_note": "third-party client to vendor backend: ban risk, read docs"
+  }
+}
